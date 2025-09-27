@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather App</title>
+  <style>
+    body { font-family: Arial; text-align: center; }
+    form { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Weather App</h1>
+  <form method="post">
+    <input type="text" name="city" placeholder="Enter City" required>
+    <button type="submit">Get Weather</button>
+  </form>
+
+  {% if data %}
+    <h2>{{ data.city }}</h2>
+    <p>Temperature: {{ data.temp }} °C</p>
+    <p>Condition: {{ data.desc }}</p>
+    <p>Humidity: {{ data.humidity }} %</p>
+  {% endif %}
+</body>
+</html>
